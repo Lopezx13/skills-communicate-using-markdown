@@ -1,5 +1,7 @@
 # Aprendizaje diario.
 ## Planificacion matutina
+<img alt="Cloudy morning" src="https://octodex.github.com/images/cloud.jpg" width="100" align="right">
+
 - [ ] Echa un vistazo al [blog de GitHub](https://github.blog/) para buscar ideas sobre temas.
 - [ ] Infórmate sobre [GitHub Pages](https://skills.github.com/#first-day-on-github).
 - [ ] Convierte mi primera entrada de blog en una página web real.
